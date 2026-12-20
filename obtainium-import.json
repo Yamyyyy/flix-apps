@@ -1,0 +1,130 @@
+﻿{
+    "apps":  [
+                 {
+                     "id":  "de.labdrop.app",
+                     "url":  "https://github.com/Yamyyyy/flix-apps",
+                     "author":  "Yamyyyy",
+                     "name":  "DropFlix (LabDrop)",
+                     "installedVersion":  null,
+                     "latestVersion":  "0",
+                     "apkUrls":  "[]",
+                     "otherAssetUrls":  "[]",
+                     "preferredApkIndex":  0,
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^DropFlix \",\"apkFilterRegEx\":\"^dropflix-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "lastUpdateCheck":  null,
+                     "pinned":  false,
+                     "categories":  [
+
+                                    ],
+                     "releaseDate":  null,
+                     "changeLog":  null,
+                     "overrideSource":  null,
+                     "allowIdChange":  false
+                 },
+                 {
+                     "id":  "de.quizhelfer",
+                     "url":  "https://github.com/Yamyyyy/flix-apps",
+                     "author":  "Yamyyyy",
+                     "name":  "Quiz Helfer",
+                     "installedVersion":  null,
+                     "latestVersion":  "0",
+                     "apkUrls":  "[]",
+                     "otherAssetUrls":  "[]",
+                     "preferredApkIndex":  0,
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Quiz\\\\ Helfer \",\"apkFilterRegEx\":\"^quizhelfer-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "lastUpdateCheck":  null,
+                     "pinned":  false,
+                     "categories":  [
+
+                                    ],
+                     "releaseDate":  null,
+                     "changeLog":  null,
+                     "overrideSource":  null,
+                     "allowIdChange":  false
+                 },
+                 {
+                     "id":  "app.wetterflix",
+                     "url":  "https://github.com/Yamyyyy/flix-apps",
+                     "author":  "Yamyyyy",
+                     "name":  "Infoflix (Wetterflix)",
+                     "installedVersion":  null,
+                     "latestVersion":  "0",
+                     "apkUrls":  "[]",
+                     "otherAssetUrls":  "[]",
+                     "preferredApkIndex":  0,
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Infoflix \",\"apkFilterRegEx\":\"^infoflix-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "lastUpdateCheck":  null,
+                     "pinned":  false,
+                     "categories":  [
+
+                                    ],
+                     "releaseDate":  null,
+                     "changeLog":  null,
+                     "overrideSource":  null,
+                     "allowIdChange":  false
+                 },
+                 {
+                     "id":  "de.teleflix.normen",
+                     "url":  "https://github.com/Yamyyyy/flix-apps",
+                     "author":  "Yamyyyy",
+                     "name":  "Normensuche",
+                     "installedVersion":  null,
+                     "latestVersion":  "0",
+                     "apkUrls":  "[]",
+                     "otherAssetUrls":  "[]",
+                     "preferredApkIndex":  0,
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Normensuche \",\"apkFilterRegEx\":\"^normensuche-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "lastUpdateCheck":  null,
+                     "pinned":  false,
+                     "categories":  [
+
+                                    ],
+                     "releaseDate":  null,
+                     "changeLog":  null,
+                     "overrideSource":  null,
+                     "allowIdChange":  false
+                 },
+                 {
+                     "id":  "de.teleflix.fernbedienung",
+                     "url":  "https://github.com/Yamyyyy/flix-apps",
+                     "author":  "Yamyyyy",
+                     "name":  "TeleFlix Fernbedienung",
+                     "installedVersion":  null,
+                     "latestVersion":  "0",
+                     "apkUrls":  "[]",
+                     "otherAssetUrls":  "[]",
+                     "preferredApkIndex":  0,
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^TeleFlix\\\\ Fernbedienung \",\"apkFilterRegEx\":\"^teleflix-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "lastUpdateCheck":  null,
+                     "pinned":  false,
+                     "categories":  [
+
+                                    ],
+                     "releaseDate":  null,
+                     "changeLog":  null,
+                     "overrideSource":  null,
+                     "allowIdChange":  false
+                 },
+                 {
+                     "id":  "de.kennzeichen.handy",
+                     "url":  "https://github.com/Yamyyyy/flix-apps",
+                     "author":  "Yamyyyy",
+                     "name":  "Kennzeichen-Handy",
+                     "installedVersion":  null,
+                     "latestVersion":  "0",
+                     "apkUrls":  "[]",
+                     "otherAssetUrls":  "[]",
+                     "preferredApkIndex":  0,
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Kennzeichen-Handy \",\"apkFilterRegEx\":\"^kennzeichen-handy-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "lastUpdateCheck":  null,
+                     "pinned":  false,
+                     "categories":  [
+
+                                    ],
+                     "releaseDate":  null,
+                     "changeLog":  null,
+                     "overrideSource":  null,
+                     "allowIdChange":  false
+                 }
+             ]
+}
