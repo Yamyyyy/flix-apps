@@ -10,7 +10,7 @@
                      "apkUrls":  "[]",
                      "otherAssetUrls":  "[]",
                      "preferredApkIndex":  0,
-                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^DropFlix \",\"apkFilterRegEx\":\"^dropflix-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^DropFlix \",\"apkFilterRegEx\":\"^dropflix-.*\\\\.apk$\",\"versionExtractionRegEx\":\"\\\\d+(\\\\.\\\\d+)+$\",\"matchGroupToUse\":\"0\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
                      "lastUpdateCheck":  null,
                      "pinned":  false,
                      "categories":  [
@@ -31,7 +31,7 @@
                      "apkUrls":  "[]",
                      "otherAssetUrls":  "[]",
                      "preferredApkIndex":  0,
-                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Quiz\\\\ Helfer \",\"apkFilterRegEx\":\"^quizhelfer-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Quiz\\\\ Helfer \",\"apkFilterRegEx\":\"^quizhelfer-.*\\\\.apk$\",\"versionExtractionRegEx\":\"\\\\d+(\\\\.\\\\d+)+$\",\"matchGroupToUse\":\"0\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
                      "lastUpdateCheck":  null,
                      "pinned":  false,
                      "categories":  [
@@ -52,7 +52,7 @@
                      "apkUrls":  "[]",
                      "otherAssetUrls":  "[]",
                      "preferredApkIndex":  0,
-                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Infoflix \",\"apkFilterRegEx\":\"^infoflix-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Infoflix \",\"apkFilterRegEx\":\"^infoflix-.*\\\\.apk$\",\"versionExtractionRegEx\":\"\\\\d+(\\\\.\\\\d+)+$\",\"matchGroupToUse\":\"0\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
                      "lastUpdateCheck":  null,
                      "pinned":  false,
                      "categories":  [
@@ -73,7 +73,7 @@
                      "apkUrls":  "[]",
                      "otherAssetUrls":  "[]",
                      "preferredApkIndex":  0,
-                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Normensuche \",\"apkFilterRegEx\":\"^normensuche-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Normensuche \",\"apkFilterRegEx\":\"^normensuche-.*\\\\.apk$\",\"versionExtractionRegEx\":\"\\\\d+(\\\\.\\\\d+)+$\",\"matchGroupToUse\":\"0\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
                      "lastUpdateCheck":  null,
                      "pinned":  false,
                      "categories":  [
@@ -94,7 +94,7 @@
                      "apkUrls":  "[]",
                      "otherAssetUrls":  "[]",
                      "preferredApkIndex":  0,
-                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^TeleFlix\\\\ Fernbedienung \",\"apkFilterRegEx\":\"^teleflix-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^TeleFlix\\\\ Fernbedienung \",\"apkFilterRegEx\":\"^teleflix-.*\\\\.apk$\",\"versionExtractionRegEx\":\"\\\\d+(\\\\.\\\\d+)+$\",\"matchGroupToUse\":\"0\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
                      "lastUpdateCheck":  null,
                      "pinned":  false,
                      "categories":  [
@@ -115,7 +115,28 @@
                      "apkUrls":  "[]",
                      "otherAssetUrls":  "[]",
                      "preferredApkIndex":  0,
-                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Kennzeichen-Handy \",\"apkFilterRegEx\":\"^kennzeichen-handy-.*\\\\.apk$\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^Kennzeichen-Handy \",\"apkFilterRegEx\":\"^kennzeichen-handy-.*\\\\.apk$\",\"versionExtractionRegEx\":\"\\\\d+(\\\\.\\\\d+)+$\",\"matchGroupToUse\":\"0\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "lastUpdateCheck":  null,
+                     "pinned":  false,
+                     "categories":  [
+
+                                    ],
+                     "releaseDate":  null,
+                     "changeLog":  null,
+                     "overrideSource":  null,
+                     "allowIdChange":  false
+                 },
+                 {
+                     "id":  "de.privat.dokuscan",
+                     "url":  "https://github.com/Yamyyyy/flix-apps",
+                     "author":  "Yamyyyy",
+                     "name":  "DokuScan",
+                     "installedVersion":  null,
+                     "latestVersion":  "0",
+                     "apkUrls":  "[]",
+                     "otherAssetUrls":  "[]",
+                     "preferredApkIndex":  0,
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^DokuScan \",\"apkFilterRegEx\":\"^dokuscan-.*\\\\.apk$\",\"versionExtractionRegEx\":\"\\\\d+(\\\\.\\\\d+)+$\",\"matchGroupToUse\":\"0\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
                      "lastUpdateCheck":  null,
                      "pinned":  false,
                      "categories":  [
