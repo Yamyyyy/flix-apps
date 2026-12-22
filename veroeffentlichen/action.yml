@@ -1,0 +1,35 @@
+# Gemeinsamer Schritt aller Handy-Apps: schickt die fertige APK hierher. Den Rest macht "Einsortieren".
+name: An flix-apps schicken
+description: Legt die APK als Zweig eingang/<kürzel>-<version> in flix-apps ab
+inputs:
+  kuerzel: { description: "z. B. teleflix", required: true }
+  version: { description: "genau der versionName der APK", required: true }
+  titel: { description: "Name im Release", required: true }
+  apk: { description: "Pfad zur APK", required: true }
+  schluessel: { description: "Secret FLIX_APPS_KEY", required: true }
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        SCHLUESSEL: ${{ inputs.schluessel }}
+        TAG: ${{ inputs.kuerzel }}-${{ inputs.version }}
+        TITEL: ${{ inputs.titel }}
+        APK: ${{ inputs.apk }}
+      run: |
+        set -euo pipefail
+        umask 077
+        T="$(mktemp -d)"
+        trap 'rm -rf "$T"' EXIT
+        printf '%s\n' "$SCHLUESSEL" > "$T/schluessel"
+        echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" > "$T/hosts"
+        export GIT_SSH_COMMAND="ssh -i $T/schluessel -o IdentitiesOnly=yes -o UserKnownHostsFile=$T/hosts"
+        git clone -q --depth 1 git@github.com:Yamyyyy/flix-apps.git "$T/repo"
+        mkdir "$T/repo/eingang"
+        cp "$APK" "$T/repo/eingang/$TAG.apk"
+        cd "$T/repo"
+        echo "$TITEL" > eingang/titel.txt
+        git checkout -q -b "eingang/$TAG"
+        git add -f eingang   # -f, weil .gitignore APKs sonst ausschließt
+        git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "$TAG"
+        git push -q origin "eingang/$TAG"
