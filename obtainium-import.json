@@ -146,6 +146,27 @@
                      "changeLog":  null,
                      "overrideSource":  null,
                      "allowIdChange":  false
+                 },
+                 {
+                     "id":  "de.dockerflix.app",
+                     "url":  "https://github.com/Yamyyyy/flix-apps",
+                     "author":  "Yamyyyy",
+                     "name":  "DockerFlix",
+                     "installedVersion":  null,
+                     "latestVersion":  "0",
+                     "apkUrls":  "[]",
+                     "otherAssetUrls":  "[]",
+                     "preferredApkIndex":  0,
+                     "additionalSettings":  "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^DockerFlix \",\"apkFilterRegEx\":\"^dockerflix-.*\\\\.apk$\",\"versionExtractionRegEx\":\"\\\\d+(\\\\.\\\\d+)+$\",\"matchGroupToUse\":\"0\",\"autoApkFilterByArch\":true,\"trackOnly\":false,\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false}",
+                     "lastUpdateCheck":  null,
+                     "pinned":  false,
+                     "categories":  [
+
+                                    ],
+                     "releaseDate":  null,
+                     "changeLog":  null,
+                     "overrideSource":  null,
+                     "allowIdChange":  false
                  }
              ]
 }

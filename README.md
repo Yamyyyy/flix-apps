@@ -14,6 +14,7 @@ Hier liegen **nur fertige APKs** (als Release-Dateien), kein Quellcode, keine Sc
 | TeleFlix Fernbedienung | `de.teleflix.fernbedienung` | `teleflix-<version>` |
 | Kennzeichen-Handy | `de.kennzeichen.handy` | `kennzeichen-handy-<version>` |
 | DokuScan | `de.privat.dokuscan` | `dokuscan-<version>` |
+| DockerFlix | `de.dockerflix.app` | `dockerflix-<version>` |
 
 Die Version im Tag ist immer der `versionName` der App (z. B. `1.0.28`), damit Obtainium sie mit der installierten Version vergleichen kann.
 
