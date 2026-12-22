@@ -1,0 +1,38 @@
+# Die App-Repos schicken ihre fertige APK als Zweig "eingang/<kürzel>-<version>" hierher (Ordner eingang/).
+# Daraus wird ein Release, danach verschwindet der Zweig wieder.
+name: Einsortieren
+
+on:
+  push:
+    branches: ["eingang/**"]
+
+permissions:
+  contents: write
+
+concurrency: einsortieren-${{ github.ref }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="${GITHUB_REF_NAME#eingang/}"
+          [[ "$tag" =~ ^[a-z][a-z-]*-[0-9]+(\.[0-9]+)+$ ]] || { echo "Ungültiger Name: $tag"; exit 1; }
+          apk="eingang/$tag.apk"
+          unzip -l "$apk" | grep -q AndroidManifest.xml
+          titel="$(head -n 1 eingang/titel.txt)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag gibt es schon."
+          else
+            gh release create "$tag" "$apk" --target main --title "$titel ${tag##*-}" --notes "Automatisch veröffentlicht."
+          fi
+      - name: Zweig aufräumen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
